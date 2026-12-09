@@ -1,0 +1,9 @@
+# mediapipe 는 0.10.21 로 고정한다. 그 이후 버전(0.10.3x, 1.x)에서는
+# mp.solutions API 가 빠져서 이 코드가 import 부터 실패한다.
+mediapipe==0.10.21
+
+# mediapipe 0.10.21 이 numpy 1.x 를 요구하므로 opencv 도 거기에 맞춘 4.x 를 쓴다.
+numpy==1.26.4
+opencv-python==4.11.0.86
+
+python-osc==1.10.3
